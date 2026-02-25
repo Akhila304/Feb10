@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .center{
+            text-align: center;
+        }
+        .pagination{
+            display: inline-block;
+        }
+        .pagination a{
+            color: black;
+            float: left;
+            padding: 8px 16px;
+            text-decoration: none;
+            transition: background-color 1s;
+            border: 1px solid #ddd;
+            font-size:30px;
+            margin: 0 6px;
+        }
+        .pagination a.active{
+            background-color: lightgreen;
+            color: white;
+             border: 1px solid brown;
+        }
+        .pagination a:hover:not(.active) {
+            background-color: pink;
+             
+        }
+    </style>
+</head>
+<body>
+       <div class="center">
+    <h1>SIMPLE PAGINATION</h1>
+ 
+    <div class="pagination">
+        <a href="#">&laquo;</a>
+        <a href="#">1</a>
+         <a  class="active" href="#">2</a>
+          <a href="#">3</a>
+           <a href="#">4</a>
+            <a href="#">5</a>
+             <a href="#">6</a>
+             <a href="#">&raquo;</a>
+
+    </div>
+    </div>
+</body>
+</html>

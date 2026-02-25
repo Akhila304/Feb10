@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation:example 2s linear 3s 2 alternate-reverse backwards;
+           /* animation-name: ;
+            animation-duration: ;
+            animation-timing-function: ;
+            animation-delay: ;
+            animation-iteration-count: ;
+            animation-direction: ;
+            animation-fill-mode: ;*/
+        }
+        @keyframes example {
+            from{
+                transform: translateX(-100%);
+                background-color: blue;
+                opacity: 0;
+
+            }
+            to{
+                transform: translateX(0);
+                opacity: 1;
+                background-color: greenyellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>

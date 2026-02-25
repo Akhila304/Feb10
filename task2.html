@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .span1{
+            background-color: goldenrod;
+            display:block;
+            width: 200px;
+            height: 100px;
+            font-size: 100px;
+            
+            border: 2px solid black;
+
+        }
+        @media only screen and(max-width:600px){
+            .span1{
+                display:block;
+                background-color:goldenrod;
+            }
+        }
+         @media only screen and (min-width:601px){
+            .span1{
+                display:inline;
+                background-color: brown;
+            }
+        }
+img{
+    height: 200px;
+    width: 200px;
+}
+          @media only screen and (max-width:600px){
+        img{
+            visibility: hidden;
+            }
+        }
+         @media only screen and (min-width:601px){
+        img{
+              display: block;
+            }
+        }
+    </style>
+</head>
+<body><center>
+    <h1>MEDIA QUERIES</h1><br>
+    <span class="span1">1</span>
+     <span class="span1">2</span>
+      <span class="span1">3</span><br>  
+
+      <img src="bargar.jpeg">
+   
+
+      <p>A burger is a popular dish consisting of a cooked, minced meat (usually beef) or plant-based patty served inside a sliced bun. </p>
+    </center> 
+     </body>
+</html>
